@@ -6,11 +6,7 @@ I am a Computer Science Engineering student at GRIET, Hyderabad, aspiring to bec
 
 ## Portfolio Website
 
-<<<<<<< HEAD
 🔗 [Visit My Portfolio](https://madhu-portfolio-one-kappa.vercel.app/)
-=======
-🔗 [Visit My Portfolio](YOUR_VERCEL_URL)
->>>>>>> 88e54c6829a5565e1eab72747d1028f0d20593a9
 
 ## About Me
 
@@ -82,7 +78,7 @@ CGPA: 9.53
 
 - **GitHub:** [MadhulathaThuraka](https://github.com/MadhulathaThuraka)
 - **LinkedIn:** [Madhu Latha Thuraka](https://www.linkedin.com/in/madhulathathuraka/)
-
+- **Portfolio:** [Live Website](https://madhu-portfolio-one-kappa.vercel.app/)
 
 ## Career Objective
 
